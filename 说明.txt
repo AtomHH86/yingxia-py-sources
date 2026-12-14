@@ -1,6 +1,6 @@
 映匣 Python 源 · 订阅合集
 ================================================
-生成时间：2026-12-14 17:35
+生成时间：2026-12-14 17:39
 源数量：10
 
 一、文件
@@ -22,7 +22,7 @@ tvbox.json      订阅入口，api 指向 ./<文件名>.py，显示名保留中�
 局域网先试（不用账号）：
   cd 到本目录执行  yingxia serve .  ，把打印的 http://内网IP:8686/tvbox.json 填进映匣
 公网长期用：
-  整目录上传到静态托管（Cloudflare Pages 拖拽、GitHub raw、VPS + nginx、对象存储公开读），
+  整目录上传到静态托管（GitHub Pages / GitHub raw、VPS + nginx、对象存储公开读），
   映匣 › 设置 › 新增订阅，填 https://…/tvbox.json
 
 三、上传前自检
@@ -36,3 +36,26 @@ tvbox.json      订阅入口，api 指向 ./<文件名>.py，显示名保留中�
 - 文件名保持 ASCII（本脚本已处理），避免空格/括号在 CDN 上被重写或 404。
 - 必须匿名可读，不要加登录页；公网建议 HTTPS。
 - 更新某个 py：替换同名文件即可，设备端刷新订阅或删掉重加。
+
+五、公开订阅地址（本仓库）
+------------------------------------------------
+  https://atomhh86.github.io/yingxia-py-sources/tvbox.json
+  备用（不依赖 Pages）：
+  https://raw.githubusercontent.com/AtomHH86/yingxia-py-sources/main/tvbox.json
+
+六、可用状态（2026-12-14 实测，mac + iphone 双端一致）
+------------------------------------------------
+  可播 4 条：红果_4K融合版、全站聚合(优化版+全季连播)、
+            全站聚合-全能版(壳子专属)、蝴蝶影院18
+  接口通但播不出 2 条：暴风资源18、茶杯狐 —— 站方播放地址 404
+  上游就断 4 条：影探4K（CMS 域名 403）、半糖直播18（接口 code=0）、
+                MissAV18（站点 403）、4K-AV（SSL 握手中断）
+  失败都在站点侧，脚本 home/detail/play 三段正常；站点恢复即自动可用。
+  重新体检：yingxia check https://atomhh86.github.io/yingxia-py-sources/tvbox.json --device iphone
+
+七、维护
+------------------------------------------------
+  收件夹：/Volumes/hdd0/Atom/MacMini/Doubao/tvbox/源/py
+  新增 py 丢进去，然后执行：
+    /Volumes/hdd0/Atom/MacMini/Doubao/tvbox/tools/sync-py-sources.sh
+  脚本会打包成 ASCII 文件名 → 生成 tvbox.json → 提交推送，Pages 约 1 分钟重建。
