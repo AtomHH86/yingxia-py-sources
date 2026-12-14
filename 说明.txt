@@ -1,0 +1,38 @@
+映匣 Python 源 · 订阅合集
+================================================
+生成时间：2026-12-14 17:35
+源数量：10
+
+一、文件
+------------------------------------------------
+4K-AV.py                           → 4kav.py             23.1 KB
+MissAV18.py                        → missav18.py         49.2 KB
+全站聚合 (优化版+全季连播).py                 → quanzhanhe.py      420.5 KB
+全站聚合-全能版 (壳子专属).py                 → quanzhanqn.py      509.7 KB
+半糖直播18.py                          → bantang18.py        78.6 KB
+影探4K-自主ai融合优化版.py                  → yingtan4k.py        49.3 KB
+暴风资源18.py                          → baofeng18.py        18.6 KB
+红果_4K融合版.py                        → hongguo.py         409.1 KB
+茶杯狐.py                             → chabeihu.py         23.7 KB
+蝴蝶影院18.py                          → hudie18.py          32.9 KB
+tvbox.json      订阅入口，api 指向 ./<文件名>.py，显示名保留中文原名
+
+二、怎么用
+------------------------------------------------
+局域网先试（不用账号）：
+  cd 到本目录执行  yingxia serve .  ，把打印的 http://内网IP:8686/tvbox.json 填进映匣
+公网长期用：
+  整目录上传到静态托管（Cloudflare Pages 拖拽、GitHub raw、VPS + nginx、对象存储公开读），
+  映匣 › 设置 › 新增订阅，填 https://…/tvbox.json
+
+三、上传前自检
+------------------------------------------------
+  yingxia sites ./tvbox.json            # 应该列出 10 条
+  yingxia check ./tvbox.json --device iphone   # 逐条跑 home→detail→play→media
+
+四、注意
+------------------------------------------------
+- json 和所有 py 必须在同一层目录，别改文件名；api 是相对路径，按订阅 json 所在目录解析。
+- 文件名保持 ASCII（本脚本已处理），避免空格/括号在 CDN 上被重写或 404。
+- 必须匿名可读，不要加登录页；公网建议 HTTPS。
+- 更新某个 py：替换同名文件即可，设备端刷新订阅或删掉重加。

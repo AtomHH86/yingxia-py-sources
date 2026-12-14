@@ -1,0 +1,1 @@
+{"repair_log": [{"t": "2026-12-14 17:36:29", "trigger": "CMS 全部域名失败", "actions": ["撤销 4 个域名冷却", "CMS 复查仍失败（Exception: 影探4K：接口未返回有效 JSON（HTTP 200 空响应））"]}]}

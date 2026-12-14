@@ -1,0 +1,110 @@
+{
+  "name": "映匣 Python 源 · 订阅合集",
+  "sites": [
+    {
+      "key": "4kav",
+      "name": "4K-AV",
+      "type": 3,
+      "api": "./4kav.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "missav18",
+      "name": "MissAV18",
+      "type": 3,
+      "api": "./missav18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "quanzhanhe",
+      "name": "全站聚合 (优化版+全季连播)",
+      "type": 3,
+      "api": "./quanzhanhe.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "quanzhanqn",
+      "name": "全站聚合-全能版 (壳子专属)",
+      "type": 3,
+      "api": "./quanzhanqn.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "bantang18",
+      "name": "半糖直播18",
+      "type": 3,
+      "api": "./bantang18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "yingtan4k",
+      "name": "影探4K-自主ai融合优化版",
+      "type": 3,
+      "api": "./yingtan4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "baofeng18",
+      "name": "暴风资源18",
+      "type": 3,
+      "api": "./baofeng18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "hongguo",
+      "name": "红果_4K融合版",
+      "type": 3,
+      "api": "./hongguo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "chabeihu",
+      "name": "茶杯狐",
+      "type": 3,
+      "api": "./chabeihu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "hudie18",
+      "name": "蝴蝶影院18",
+      "type": 3,
+      "api": "./hudie18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}
