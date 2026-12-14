@@ -31,10 +31,14 @@ https://raw.githubusercontent.com/AtomHH86/yingxia-py-sources/main/tvbox.json
 | bantang18 | 半糖直播18 | bantang18.py | ❌ 接口返回 code=0；IP 直连证书校验失败 |
 | missav18 | MissAV18 | missav18.py | ❌ 站点 403 |
 | 4kav | 4K-AV | 4kav.py | ❌ 域名 SSL 握手中断（当前网络不可达） |
+| bantang18 | 半糖直播18 | bantang18.py | ⚠️ 0.3.0 起可出流（Mac FLV）；iPhone 上 media 403，时好时坏 |
 
 判定标准：`yingxia check` 走完 home → detail → play → media，media 必须真取到视频字节 / HLS 播放列表。
 「⚠️」是脚本三个阶段都正常、但站方给的播放地址本身失效；「❌」是更上游就断了。
 这些失败都在站点侧，不是脚本或客户端问题，站点恢复后自动可用。
+
+**别拿 App 订阅页的绿点当能播**：那个点只表示站点首页拉得到内容。
+暴风资源18、茶杯狐在这里都是绿的，但每条线路的播放地址都是 404/403。
 
 ## 更新方式
 
