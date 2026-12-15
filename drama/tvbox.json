@@ -5,7 +5,7 @@
       "key": "hongguo",
       "name": "红果_4K融合版",
       "type": 3,
-      "api": "./hongguo.py",
+      "api": "./hongguo.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

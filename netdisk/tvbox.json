@@ -5,7 +5,7 @@
       "key": "wanou",
       "name": "玩偶（夸克/115）",
       "type": 3,
-      "api": "./wanou.js",
+      "api": "./wanou.yxjs",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

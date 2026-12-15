@@ -83,8 +83,9 @@ yingxia-sources/
 
 ## 五、已知限制
 
-- `.yxjs` / `.yxpy` 是加密脚本，只有映匣 App 能解密，命令行自检报 “private script” 属正常。
-- `netdisk/wanou.js` 需要夸克或 115 Cookie；`movie/youtube.py` 需先在源内登录 YouTube。
+- 点播目录发布的是 `.yxjs` / `.yxpy` 私有脚本，只有映匣 App 能解密运行；命令行不能执行加密产物，排障需修改本机 `源/` 明文后重新生成。
+- `live/cctv/` 直播蜘蛛和 `subtitle/` 字幕脚本保持原格式，未做点播私有转换。
+- `netdisk/wanou.yxjs` 需要夸克或 115 Cookie；`movie/youtube.yxpy` 需先在源内登录 YouTube。
 - 命令行自检受出口地区影响：国内 CDN 可能对境外出口和机房 IP 返回 403 / 限速，不代表 iPhone 真机不可用。
 
 ## 六、维护更新
