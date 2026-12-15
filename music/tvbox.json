@@ -1,0 +1,40 @@
+{
+  "name": "映匣 · 音乐",
+  "sites": [
+    {
+      "key": "quanwang",
+      "name": "全网音乐",
+      "type": 3,
+      "api": "./quanwang.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "mingming",
+      "name": "明明音乐",
+      "type": 3,
+      "api": "./mingming.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "spotify",
+      "name": "Spotify 音乐",
+      "type": 3,
+      "api": "./spotify.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}

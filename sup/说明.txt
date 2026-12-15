@@ -1,0 +1,17 @@
+映匣 · 成人 AV（sup）
+================================================
+生成时间：2026-12-15 14:23
+源数量：5
+
+一、订阅地址
+------------------------------------------------
+  https://atomhh86.github.io/yingxia-sources/sup/tvbox.json
+  映匣 › 设置 › 订阅 › 新增，粘贴上面这条即可。
+
+二、文件
+------------------------------------------------
+  SupJAV                     supjav.js          31.9 KB
+  MissAV                     missav.js          26.2 KB
+  MissAV18                   missav18.py        49.2 KB
+  AVJB18                     avjb18.py          36.0 KB
+  InsAV                      insav.yxjs         9.9 KB  ← 加密脚本 .yxjs，仅映匣可解

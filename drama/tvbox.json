@@ -1,0 +1,50 @@
+{
+  "name": "映匣 · 短剧",
+  "sites": [
+    {
+      "key": "hongguo",
+      "name": "红果_4K融合版",
+      "type": 3,
+      "api": "./hongguo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "hongguo-full",
+      "name": "红果全通版",
+      "type": 3,
+      "api": "./hongguo-full.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "juhe8",
+      "name": "短剧·聚合八合一",
+      "type": 3,
+      "api": "./juhe8.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "heitao",
+      "name": "黑桃短剧",
+      "type": 3,
+      "api": "./heitao.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}

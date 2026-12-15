@@ -1,0 +1,60 @@
+{
+  "name": "映匣 · 成人 AV",
+  "sites": [
+    {
+      "key": "supjav",
+      "name": "SupJAV",
+      "type": 3,
+      "api": "./supjav.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "missav",
+      "name": "MissAV",
+      "type": 3,
+      "api": "./missav.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "missav18",
+      "name": "MissAV18",
+      "type": 3,
+      "api": "./missav18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "avjb18",
+      "name": "AVJB18",
+      "type": 3,
+      "api": "./avjb18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "insav",
+      "name": "InsAV",
+      "type": 3,
+      "api": "./insav.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}

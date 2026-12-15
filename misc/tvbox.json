@@ -1,0 +1,15 @@
+{
+  "name": "映匣 · 其他",
+  "sites": [],
+  "lives": [
+    {
+      "name": "直播电视",
+      "url": "./live.m3u",
+      "type": 0
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}

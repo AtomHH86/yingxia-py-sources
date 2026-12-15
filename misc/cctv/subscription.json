@@ -1,0 +1,1 @@
+{"sites":[{"key":"cctv","name":"央视全频道","type":3,"api":"./cctv.js","searchable":1,"quickSearch":1,"filterable":1},{"key":"cctv4k","name":"央视4K","type":3,"api":"./cctv4k.js","searchable":1,"quickSearch":1,"filterable":1}],"lives":[{"name":"直播","url":"./lives.txt","ua":"Mozilla/5.0","header":{}}]}

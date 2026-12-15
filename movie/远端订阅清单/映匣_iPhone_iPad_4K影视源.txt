@@ -1,0 +1,23 @@
+映匣 iPhone / iPad 通用稳定 4K 影视源（2026-11-29 实测 HTTP 200 可用）
+
+【一、真 4K 高码率主力（直连 + 夸克/百度网盘，建议先加前两条）】
+
+1. 王二小放牛娃（11-27 更新，花卷4K / 玩偶4K / 观影4K / 七味4K）
+https://9280.kstore.vip/newwex.json
+
+2. 小米（11-27 更新，花卷/玩偶 4K + 猪猪/追剧/师兄直连）
+https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+
+3. 高天流云 0821 纯净版（去广告，玩偶 4K + 苹果/糯米/白白直连）
+https://mnyuer.github.io/tvbox-manager/static/clean/0821.json
+
+4. 饭太硬主线（老牌最稳）
+http://www.饭太硬.com/tv
+
+【二、免网盘扫码纯直连兜底】
+
+5. YSC 86站纯直连
+https://jihulab.com/mengzhu2/ysc/-/raw/main/YSC.json
+
+6. 南风 XC
+https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json

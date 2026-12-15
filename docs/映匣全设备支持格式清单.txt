@@ -1,0 +1,41 @@
+映匣（Yingxia / Silicon）最新全设备支持格式清单
+（依据 jo32/tvbox-silicon 官方仓库实查整理）
+
+一、支持设备与版本要求
+1. iPhone / iPad：iOS / iPadOS 17 及以上（TestFlight 或 .ipa 自签）
+2. Apple TV：tvOS 17 及以上（TestFlight 或 .ipa 自签）
+3. Mac：macOS 15 及以上（Apple Silicon 与 Intel 双架构已公证 .dmg，免自签）
+
+二、全设备通用格式（iPhone / iPad / Apple TV / Mac 四端全支持）
+1. TVBox JSON 订阅
+   - 单仓 JSON（sites / lives / parses）
+   - 多仓 JSON（{"urls": [...]}）
+   - 支持明文及常见加密封装配置（如南风、饭太硬等）
+   - 支持 type: 1（苹果 CMS JSON 采集接口）与 type: 3（JS / JAR 爬虫）
+
+2. JavaScript（.js）
+   - 引擎：iOS / iPadOS / tvOS 内置 QuickJS-ng v0.17.0；Mac 内置 Node 25
+   - 最稳通用格式：标准 CatVod / TVBox type: 3 单文件 ES5 JS（__JS_SPIDER__ + module.exports，走内置 req()）
+   - 内置公共库：cheerio.min.js、crypto-js.js、cat.js、gbk.js、similarity.js
+   - 注意：drpy2 规则文件不能直接单文件导入，必须搭配 drpy2.min.js 及全部同目录依赖通过订阅 JSON 加载
+
+3. JAR 插件（.jar）
+   - iOS / iPadOS / tvOS 内置 OpenJDK Zero + unidbg/Unicorn（支持 FishGuard / ftyguard 等安卓 ARM64 原生保护库）
+   - Mac 使用桌面 JVM
+   - 支持经典 CatVod JAR 与 FongMi 新版 Spider SDK
+   - 注意：iOS / tvOS 首次加载带 Guard 的大型 JAR 会有 20~30 秒冷启动编译耗时，之后走本地缓存
+
+4. 直播源（.m3u / .m3u8 / .txt）
+   - 标准 M3U / M3U8 列表（支持台标与 EPG 节目单）
+   - 常见 TVBox 分组 TXT 格式（频道名,播放地址）
+
+三、仅 Mac 版支持的格式
+1. Python（.py）
+   - 仅 Mac 版内置独立 CPython 3.12 环境（含 requests、beautifulsoup4、lxml、pycryptodome 等常用爬虫库）
+   - iPhone / iPad / Apple TV 端不支持 .py 插件
+
+四、播放与加密解密能力（全端通用）
+- 原生 AVKit / AVPlayer + 内置 FFmpeg
+- 支持直连 HLS（.m3u8）/ MP4、Dolby Vision 与 E-AC-3 Atmos 透传
+- 支持 JS 返回 { url, decryptKey, backupUrls } 走映匣本机 CENC 解密（例如红果 1080P 加密流）
+- 支持内置网盘登录态透传（夸克、百度、115 等）

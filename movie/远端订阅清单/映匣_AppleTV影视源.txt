@@ -1,0 +1,23 @@
+映匣 Apple TV 稳定影视源（2026-11-29 实测 HTTP 200 可用）
+
+【一、直连秒播优先（Apple TV 最稳，免网盘扫码）】
+
+1. YSC 86站纯直连
+https://jihulab.com/mengzhu2/ysc/-/raw/main/YSC.json
+
+2. 高天流云 0821 纯净版（86 站，去广告）
+https://mnyuer.github.io/tvbox-manager/static/clean/0821.json
+
+3. 南风 XC（直连站多，映匣原生支持）
+https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
+
+【二、4K 大仓（直连 + 网盘，首次冷启动稍慢）】
+
+4. 王二小放牛娃（95 站）
+https://9280.kstore.vip/newwex.json
+
+5. 小米（44 站）
+https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json
+
+6. 饭太硬主线（老牌稳定，JAR 首次加载较慢）
+http://www.饭太硬.com/tv
