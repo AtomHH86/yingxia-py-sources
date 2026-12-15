@@ -52,16 +52,6 @@
       "ext": {}
     },
     {
-      "key": "yingtan4k",
-      "name": "影探4K-自主ai融合优化版",
-      "type": 3,
-      "api": "./yingtan4k.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "baofeng18",
       "name": "暴风资源18",
       "type": 3,

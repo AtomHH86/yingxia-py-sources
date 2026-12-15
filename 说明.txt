@@ -1,7 +1,7 @@
 映匣 Python 源 · 订阅合集
 ================================================
-生成时间：2026-12-15 11:21
-源数量：10
+生成时间：2026-12-15 13:43
+源数量：9
 
 一、文件
 ------------------------------------------------
@@ -10,7 +10,6 @@ MissAV18.py                        → missav18.py         49.2 KB
 全站聚合 (优化版+全季连播).py                 → quanzhanhe.py      420.5 KB
 全站聚合-全能版 (壳子专属).py                 → quanzhanqn.py      509.7 KB
 半糖直播18.py                          → bantang18.py        78.6 KB
-影探4K-自主ai融合优化版.py                  → yingtan4k.py        49.3 KB
 暴风资源18.py                          → baofeng18.py        18.6 KB
 红果_4K融合版.py                        → hongguo.py         409.1 KB
 茶杯狐.py                             → chabeihu.py         23.7 KB
@@ -27,7 +26,7 @@ tvbox.json      订阅入口，api 指向 ./<文件名>.py，显示名保留中�
 
 三、上传前自检
 ------------------------------------------------
-  yingxia sites ./tvbox.json            # 应该列出 10 条
+  yingxia sites ./tvbox.json            # 应该列出 9 条
   yingxia check ./tvbox.json --device iphone   # 逐条跑 home→detail→play→media
 
 四、注意
@@ -45,18 +44,21 @@ tvbox.json      订阅入口，api 指向 ./<文件名>.py，显示名保留中�
 
 六、可用状态（2026-12-15，映匣 CLI 0.3.0）
 ------------------------------------------------
-  真机（iPhone，国内网络）实测：10 条里 9 条能播，只有影探4K 挂掉。
+  当前 9 条源，iPhone 真机（国内网络）全部可播。
+  影探4K 已于 2026-12-15 下架：站方 lyyytv.cn 整站下线，
+  所有子域（cms / cmsyt114 / m / ym4kjx…）无论路径与 UA 都只回一张
+  nginx 固定 403 页（Last-Modified 2025-06-05，连 / 也 403）。
+  它强绑定影探自家的 AES 加密播放地址与专用域名，指到别家 CMS 也播不出。
+  站方换域名复活时，用 extend 接回去即可，不用改 py：
+    "ext": {"cms_domains": ["http://新域名"]}
 
   CLI 复测受出口地区影响，别直接照抄数字：
     本机（出口 107.149.65.92，境外）
-      4~5 条过检；暴风资源18 / 茶杯狐 的 CDN 直接回
-      「403 The region has been denied.」，全站聚合偶发 HTTP/2 流中断。
+      全站聚合两版报 ERR_HTTP2_STREAM_ERROR（代理改包），
+      暴风资源18 / 茶杯狐 的 CDN 回「403 The region has been denied.」。
     云主机（国内出口）
-      茶杯狐 PASS（HLS）、红果 PASS、两个全站聚合 PASS、蝴蝶影院18 PASS，
-      暴风资源18 卡在 bfzyapi.com 8 秒读超时（海外 IP 被限速）。
-
+      除 MissAV18、4K-AV 外均过检；这两条是境外站点，被本地出口挡。
   结论：这些 py 的播放链路依赖国内线路，境外出口跑 check 会大面积假失败。
-  要贴近真机的结论，用国内网络的机器跑，或者直接在 App 里点开片子看。
 
   重新体检：
     yingxia check https://atomhh86.github.io/yingxia-py-sources/tvbox.json --device iphone
