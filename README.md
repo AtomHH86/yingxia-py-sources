@@ -19,26 +19,30 @@ https://raw.githubusercontent.com/AtomHH86/yingxia-py-sources/main/tvbox.json
 
 ## 当前包含
 
-| key | 显示名 | 文件 | 状态 |
+| key | 显示名 | 文件 | 真机播放 |
 | --- | --- | --- | --- |
-| hongguo | 红果_4K融合版 | hongguo.py | ✅ 可播（MP4） |
-| quanzhanhe | 全站聚合（优化版+全季连播） | quanzhanhe.py | ✅ 可播（HLS） |
-| quanzhanqn | 全站聚合-全能版（壳子专属） | quanzhanqn.py | ✅ 可播（HLS） |
-| hudie18 | 蝴蝶影院18 | hudie18.py | ✅ 可播（HLS） |
-| baofeng18 | 暴风资源18 | baofeng18.py | ⚠️ 接口通，播放地址 404（站方 CDN） |
-| chabeihu | 茶杯狐 | chabeihu.py | ⚠️ 详情通，播放地址 404（站方 CDN） |
+| hongguo | 红果_4K融合版 | hongguo.py | ✅ |
+| quanzhanhe | 全站聚合（优化版+全季连播） | quanzhanhe.py | ✅ |
+| quanzhanqn | 全站聚合-全能版（壳子专属） | quanzhanqn.py | ✅ |
+| hudie18 | 蝴蝶影院18 | hudie18.py | ✅ |
+| bantang18 | 半糖直播18 | bantang18.py | ✅ |
+| baofeng18 | 暴风资源18 | baofeng18.py | ✅ |
+| chabeihu | 茶杯狐 | chabeihu.py | ✅ |
+| missav18 | MissAV18 | missav18.py | ✅ |
+| 4kav | 4K-AV | 4kav.py | ✅ |
 | yingtan4k | 影探4K-自主ai融合优化版 | yingtan4k.py | ❌ CMS 域名全部 403 |
-| bantang18 | 半糖直播18 | bantang18.py | ❌ 接口返回 code=0；IP 直连证书校验失败 |
-| missav18 | MissAV18 | missav18.py | ❌ 站点 403 |
-| 4kav | 4K-AV | 4kav.py | ❌ 域名 SSL 握手中断（当前网络不可达） |
-| bantang18 | 半糖直播18 | bantang18.py | ⚠️ 0.3.0 起可出流（Mac FLV）；iPhone 上 media 403，时好时坏 |
+
+设备端 9/10 可播（2026-12-15，iPhone，国内网络），唯一失效的是影探4K——它依赖的
+`m.lyyytv.cn` 等 CMS 域名全部 403，跟设备无关。
+
+**CLI 的 `check` 数字会骗人，注意出口地区。** 这批 py 的播放地址都是国内 CDN，
+境外出口会被按地区拒绝（CDN 直接回 `403 The region has been denied.`），
+在这台挂着代理的 Mac 上跑只有 3~5 条通过；换到国内出口的机器上，
+茶杯狐、两个全站聚合、红果、蝴蝶影院18 就都过了。要在 CLI 上复现真机结论，
+得用国内网络的机器跑 `yingxia check`，否则请以 App 里点开播放为准。
 
 判定标准：`yingxia check` 走完 home → detail → play → media，media 必须真取到视频字节 / HLS 播放列表。
-「⚠️」是脚本三个阶段都正常、但站方给的播放地址本身失效；「❌」是更上游就断了。
-这些失败都在站点侧，不是脚本或客户端问题，站点恢复后自动可用。
-
-**别拿 App 订阅页的绿点当能播**：那个点只表示站点首页拉得到内容。
-暴风资源18、茶杯狐在这里都是绿的，但每条线路的播放地址都是 404/403。
+App 订阅页的绿点则只表示「站点首页拉得到内容」，比 check 宽松，别拿它当能播的证据。
 
 ## 更新方式
 
