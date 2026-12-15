@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>映匣 / TVBox 源合集</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #fff; --ink: #17181c; --sub: #6b7078;
+    --line: #e7e9ee; --brand: #2f6fed; --brand-ink: #fff; --ok: #16a34a;
+    --radius: 16px; --shadow: 0 1px 3px rgba(20,24,40,.06), 0 8px 24px rgba(20,24,40,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e1014; --card:#171a21; --ink:#eef0f4; --sub:#9aa3b2; --line:#262b36;
+            --brand:#5b8cff; --brand-ink:#0b1020; --shadow:none; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  .wrap { max-width:1080px; margin:0 auto; padding:32px 20px 64px; }
+  header.hero { margin-bottom:24px; }
+  h1 { font-size:28px; margin:0 0 8px; letter-spacing:.5px; }
+  .meta { color:var(--sub); font-size:14px; }
+  .meta code { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:2px 7px; }
+  .tip { margin:16px 0 0; padding:12px 14px; border:1px solid var(--line); border-radius:12px;
+         background:var(--card); color:var(--sub); font-size:14px; }
+  .tip b { color:var(--ink); }
+  .toolbar { margin:22px 0 8px; }
+  #search { width:100%; padding:13px 16px; border-radius:14px; border:1px solid var(--line);
+            background:var(--card); color:var(--ink); font-size:15px; outline:none; }
+  #search:focus { border-color:var(--brand); }
+  h2 { font-size:20px; margin:34px 0 4px; display:flex; align-items:center; gap:10px; }
+  h2 .en { color:var(--sub); font-size:13px; font-weight:400; }
+  .section-sub { color:var(--sub); font-size:14px; margin:0 0 16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+          padding:18px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:10px; }
+  .card-head { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .card h3 { margin:0; font-size:17px; }
+  .badge { flex:none; font-size:12px; color:var(--sub); border:1px solid var(--line);
+           border-radius:999px; padding:3px 10px; white-space:nowrap; }
+  .desc { margin:0; color:var(--sub); font-size:14px; min-height:42px; }
+  code.url { display:block; font-size:12px; word-break:break-all; color:var(--sub);
+             background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:8px 10px; }
+  .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:4px; }
+  .btn { appearance:none; border:1px solid var(--line); background:var(--card); color:var(--ink);
+         border-radius:10px; padding:9px 14px; font-size:14px; cursor:pointer; text-decoration:none;
+         display:inline-flex; align-items:center; justify-content:center; }
+  .btn:hover { border-color:var(--brand); }
+  .btn.primary { background:var(--brand); border-color:var(--brand); color:var(--brand-ink); font-weight:600; }
+  .btn.ghost { color:var(--sub); }
+  footer { margin-top:40px; color:var(--sub); font-size:13px; border-top:1px solid var(--line); padding-top:18px; }
+  footer a { color:var(--brand); text-decoration:none; }
+  #toast { position:fixed; left:50%; bottom:28px; transform:translateX(-50%) translateY(20px);
+           background:var(--ink); color:var(--bg); padding:10px 18px; border-radius:999px; font-size:14px;
+           opacity:0; pointer-events:none; transition:.25s; }
+  #toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>映匣 / TVBox 源合集</h1>
+    <div class="meta">GitHub Pages · 更新于 <span>2026-12-15 16:53</span> · <code>atomhh86.github.io/yingxia-sources</code></div>
+    <p class="tip">用 <b>iPhone / iPad</b> 打开本页，点卡片上的 <b>「在映匣添加」</b> 会自动唤起映匣并弹出确认；
+      也可以复制地址后到 映匣 › 设置 › 订阅 › 新增。订阅显示名以你在 App 里确认的名称为准。</p>
+    <div class="toolbar"><input id="search" type="search" placeholder="筛选分类，例如：Sup、直播、字幕、音乐…"></div>
+  </header>
+
+  <h2>一、订阅地址 <span class="en">点播 / 直播</span></h2>
+  <p class="section-sub">每个分类是一条独立的 tvbox.json 订阅。</p>
+  <div class="grid" id="vod-grid">
+        <article class="card" data-q="Sup sup SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧（疑似成人优先）">
+          <div class="card-head">
+            <h3>Sup</h3><span class="badge">6 个源</span>
+          </div>
+          <p class="desc">SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧（疑似成人优先）</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/sup/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fsup%2Ftvbox.json&amp;name=Sup">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/sup/tvbox.json">复制地址</button><a class="btn ghost" href="sup/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="影视 movie 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、YouTube、动漫五站">
+          <div class="card-head">
+            <h3>影视</h3><span class="badge">12 个源</span>
+          </div>
+          <p class="desc">全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、YouTube、动漫五站</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/movie/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fmovie%2Ftvbox.json&amp;name=%E5%BD%B1%E8%A7%86">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/movie/tvbox.json">复制地址</button><a class="btn ghost" href="movie/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="短剧 drama 红果 ×2、短剧聚合八合一">
+          <div class="card-head">
+            <h3>短剧</h3><span class="badge">3 个源</span>
+          </div>
+          <p class="desc">红果 ×2、短剧聚合八合一</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/drama/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fdrama%2Ftvbox.json&amp;name=%E7%9F%AD%E5%89%A7">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/drama/tvbox.json">复制地址</button><a class="btn ghost" href="drama/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="音乐 music 全网音乐、明明音乐、Spotify">
+          <div class="card-head">
+            <h3>音乐</h3><span class="badge">3 个源</span>
+          </div>
+          <p class="desc">全网音乐、明明音乐、Spotify</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/music/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fmusic%2Ftvbox.json&amp;name=%E9%9F%B3%E4%B9%90">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/music/tvbox.json">复制地址</button><a class="btn ghost" href="music/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="网盘 netdisk 玩偶（夸克 / 115）">
+          <div class="card-head">
+            <h3>网盘</h3><span class="badge">1 个源</span>
+          </div>
+          <p class="desc">玩偶（夸克 / 115）</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/netdisk/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fnetdisk%2Ftvbox.json&amp;name=%E7%BD%91%E7%9B%98">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/netdisk/tvbox.json">复制地址</button><a class="btn ghost" href="netdisk/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="小说 novel 暂无，保留分类">
+          <div class="card-head">
+            <h3>小说</h3><span class="badge">待收集</span>
+          </div>
+          <p class="desc">暂无，保留分类</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/novel/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fnovel%2Ftvbox.json&amp;name=%E5%B0%8F%E8%AF%B4">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/novel/tvbox.json">复制地址</button><a class="btn ghost" href="novel/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="漫画 comic 暂无，保留分类">
+          <div class="card-head">
+            <h3>漫画</h3><span class="badge">待收集</span>
+          </div>
+          <p class="desc">暂无，保留分类</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/comic/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fcomic%2Ftvbox.json&amp;name=%E6%BC%AB%E7%94%BB">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/comic/tvbox.json">复制地址</button><a class="btn ghost" href="comic/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article>
+
+        <article class="card" data-q="其他 misc 暂无，保留分类">
+          <div class="card-head">
+            <h3>其他</h3><span class="badge">待收集</span>
+          </div>
+          <p class="desc">暂无，保留分类</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/misc/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fmisc%2Ftvbox.json&amp;name=%E5%85%B6%E4%BB%96">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/misc/tvbox.json">复制地址</button><a class="btn ghost" href="misc/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article></div>
+
+  <h2>直播订阅</h2>
+  <p class="section-sub">m3u 列表与央视仓已合并为一条。</p>
+  <div class="grid">
+        <article class="card" data-q="直播 live ">
+          <div class="card-head">
+            <h3>直播</h3><span class="badge">2 站点 · 2 直播表</span>
+          </div>
+          <p class="desc"></p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/live/tvbox.json</code>
+          <div class="actions"><a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Flive%2Ftvbox.json&amp;name=%E7%9B%B4%E6%92%AD">在映匣添加</a><button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/live/tvbox.json">复制地址</button><a class="btn ghost" href="live/%E8%AF%B4%E6%98%8E.txt">说明</a></div>
+        </article></div>
+
+  <h2>二、功能组件 <span class="en">非点播订阅</span></h2>
+  <p class="section-sub">CatPaw 可直接导入；字幕等按提示到对应设置页填写。</p>
+  <div class="grid">
+        <article class="card" data-q="catpaw 猫源包">
+          <div class="card-head"><h3>CatPaw 猫源包</h3><span class="badge">合集订阅</span></div>
+          <p class="desc">几十个站点的 CatPaw 聚合包，本身是一条独立订阅。</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/catpaw/index.js.md5</code>
+          <div class="actions">
+            <a class="btn primary" href="yingxia://import?url=https%3A%2F%2Fatomhh86.github.io%2Fyingxia-sources%2Fcatpaw%2Findex.js.md5&amp;name=CatPaw%20%E7%8C%AB%E6%BA%90%E5%8C%85">在映匣添加</a>
+            <button class="btn" data-copy="https://atomhh86.github.io/yingxia-sources/catpaw/index.js.md5">复制地址</button>
+          </div>
+        </article>
+
+        <article class="card" data-q="subtitle 字幕 SubHD 字幕">
+          <div class="card-head"><h3>SubHD 字幕</h3><span class="badge">字幕组件</span></div>
+          <p class="desc">不是点播订阅；复制后到「设置 › 字幕 › 字幕来源」里添加。</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/subtitle/subhd.js</code>
+          <div class="actions"><button class="btn primary" data-copy="https://atomhh86.github.io/yingxia-sources/subtitle/subhd.js">复制字幕地址</button></div>
+        </article>
+
+        <article class="card" data-q="subtitle 字幕 迅雷字幕">
+          <div class="card-head"><h3>迅雷字幕</h3><span class="badge">字幕组件</span></div>
+          <p class="desc">不是点播订阅；复制后到「设置 › 字幕 › 字幕来源」里添加。</p>
+          <code class="url">https://atomhh86.github.io/yingxia-sources/subtitle/thunder-sub.js</code>
+          <div class="actions"><button class="btn primary" data-copy="https://atomhh86.github.io/yingxia-sources/subtitle/thunder-sub.js">复制字幕地址</button></div>
+        </article>
+
+        <article class="card" data-q="danmaku 弹幕">
+          <div class="card-head"><h3>弹幕接口</h3><span class="badge">待收集</span></div>
+          <p class="desc">弹幕脚本尚未收集。拿到 .js 后放入源文件夹重新发布，地址会出现在这里；在 设置 › 播放 › 弹幕接口 配置。</p>
+        </article></div>
+
+  <footer>
+    <p>备用 raw 地址：<code>https://raw.githubusercontent.com/AtomHH86/yingxia-sources/main/&lt;分类&gt;/tvbox.json</code></p>
+    <p>维护脚本：<code>tools/build-sources.py</code> + <code>tools/sync-sources.sh</code>；
+       源文件放在本机 <code>tvbox/源/</code>。</p>
+  </footer>
+</div>
+<div id="toast">已复制</div>
+<script>
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(text) {
+    toast.textContent = text;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 1600);
+  }
+  async function copyText(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+    }
+    showToast('已复制：' + text.split('/').pop());
+  }
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-copy]');
+    if (btn) { e.preventDefault(); copyText(btn.getAttribute('data-copy')); }
+  });
+  const q = document.getElementById('search');
+  q.addEventListener('input', () => {
+    const kw = q.value.trim().toLowerCase();
+    document.querySelectorAll('.card').forEach(card => {
+      card.classList.toggle('hidden', kw && !card.dataset.q.toLowerCase().includes(kw));
+    });
+  });
+</script>
+</body>
+</html>

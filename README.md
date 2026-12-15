@@ -1,6 +1,7 @@
 # 映匣 / TVBox 源合集
 
 GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一条 `tvbox.json` 订阅。
+手机端导航首页（可一键唤起映匣导入）：<https://atomhh86.github.io/yingxia-sources/>
 
 ## 目录
 
