@@ -30,16 +30,22 @@ https://raw.githubusercontent.com/AtomHH86/yingxia-py-sources/main/tvbox.json
 | chabeihu | 茶杯狐 | chabeihu.py | ✅ |
 | missav18 | MissAV18 | missav18.py | ✅ |
 | 4kav | 4K-AV | 4kav.py | ✅ |
-| yingtan4k | 影探4K-自主ai融合优化版 | yingtan4k.py | ❌ CMS 域名全部 403 |
 
-设备端 9/10 可播（2026-12-15，iPhone，国内网络），唯一失效的是影探4K——它依赖的
-`m.lyyytv.cn` 等 CMS 域名全部 403，跟设备无关。
+9/9 可播（2026-12-15，iPhone，国内网络）。
 
-**CLI 的 `check` 数字会骗人，注意出口地区。** 这批 py 的播放地址都是国内 CDN，
-境外出口会被按地区拒绝（CDN 直接回 `403 The region has been denied.`），
-在这台挂着代理的 Mac 上跑只有 3~5 条通过；换到国内出口的机器上，
-茶杯狐、两个全站聚合、红果、蝴蝶影院18 就都过了。要在 CLI 上复现真机结论，
-得用国内网络的机器跑 `yingxia check`，否则请以 App 里点开播放为准。
+影探4K 已下架：站方 `lyyytv.cn` 整站下线，所有子域（`cms` / `cmsyt114` / `m` / `ym4kjx`…）
+无论路径、UA、Referer、http/https 都只回同一张 nginx 403 页（`Last-Modified: 2025-06-05`，连 `/` 也 403）。
+它强绑定影探自家的 AES 加密播放地址和专用域名，指到别家 CMS 也播不出来。
+站方换域名复活时，用 `ext` 接回去即可，不用改 py：
+
+```json
+"ext": {"cms_domains": ["http://新域名"]}
+```
+
+**CLI 的 `check` 数字会骗人，注意出口地区。** 这批 py 的播放地址都是国内 CDN。
+境外出口（这台 Mac 走代理，出口在美国）只剩 3/9，CDN 直接回 `403 The region has been denied.`；
+换到云主机（机房 IP）是 5/9，暴风资源18 的 API 8 秒读超时、半糖直播18 的登录接口 503。
+两种环境都不是家用线路，所以数字偏低——真机点开能播就以真机为准。
 
 判定标准：`yingxia check` 走完 home → detail → play → media，media 必须真取到视频字节 / HLS 播放列表。
 App 订阅页的绿点则只表示「站点首页拉得到内容」，比 check 宽松，别拿它当能播的证据。
