@@ -12,10 +12,10 @@
       "ext": {}
     },
     {
-      "key": "hongguo-full",
-      "name": "红果全通版",
+      "key": "hongguo-danmu",
+      "name": "红果短剧·弹幕版",
       "type": 3,
-      "api": "./hongguo-full.js",
+      "api": "./hongguo-danmu.yxjs",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

@@ -120,6 +120,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "ruyi",
+      "name": "如意资源",
+      "type": 3,
+      "api": "./ruyi.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],
