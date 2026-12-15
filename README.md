@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/AtomHH86/yingxia-sources/main/<分类>/tvbox.j
 | 迅雷字幕 | `subtitle/` | `https://atomhh86.github.io/yingxia-sources/subtitle/thunder-sub.js` | 设置 › 字幕 › 字幕来源 |
 | 弹幕接口 | `danmaku/` | 暂无文件，拿到弹幕 js 后放这里 | 设置 › 播放 › 弹幕接口 |
 
-直播除了 `live/tvbox.json` 里的 m3u，CCTV 仓在 `live/cctv/`（CatPaw 形态，可单独订阅 `live/cctv/subscription.json`）。
+直播有两份互相独立的内容：`live/tvbox.json` 挂原 `live.m3u`（约 92 台）；`live/cctv/` 是央视全频道专包，自带两个站点和 319 台列表，需另加订阅 `live/cctv/subscription.json`。
 
 ## 分类规则
 
