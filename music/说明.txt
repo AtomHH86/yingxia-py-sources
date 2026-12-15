@@ -1,6 +1,6 @@
 映匣 · 音乐（music）
 ================================================
-生成时间：2026-12-15 14:23
+生成时间：2026-12-15 14:28
 源数量：3
 
 一、订阅地址
@@ -10,6 +10,17 @@
 
 二、文件
 ------------------------------------------------
-  全网音乐                       quanwang.js        20.9 KB
-  明明音乐                       mingming.js        10.9 KB
-  Spotify 音乐                 spotify.yxjs       39.3 KB  ← 加密脚本 .yxjs
+  全网音乐                  quanwang.js         20.9 KB   
+  明明音乐                  mingming.js         10.9 KB   
+  Spotify 音乐              spotify.yxjs        39.3 KB   ← 加密脚本 .yxjs
+
+三、注意
+------------------------------------------------
+  - Spotify 音乐：加密脚本（.yxjs），只有映匣 App 能打开，命令行自检会报 “This is a Yingxia private script”，属正常。
+
+四、通用说明
+------------------------------------------------
+  - tvbox.json 与所有源文件必须在同一层目录，api 是相对路径，别单独挪文件。
+  - 文件名保持 ASCII，中文名在 json 的 name 里，避免 CDN 上空格/括号 404。
+  - 命令行自检：yingxia check https://atomhh86.github.io/yingxia-sources/music/tvbox.json
+  - 自检受出口地区影响：这批源多是国内 CDN，境外出口会出现假失败。

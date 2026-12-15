@@ -1,6 +1,6 @@
 映匣 · 其他（misc）
 ================================================
-生成时间：2026-12-15 14:23
+生成时间：2026-12-15 14:28
 源数量：0
 
 一、订阅地址
@@ -18,3 +18,10 @@
   subhd.js          SubHD 字幕源 → 映匣 › 设置 › 字幕 › 字幕来源，填它的 URL
   thunder-sub.js    迅雷字幕源 → 同上
   cctv/             CCTV 全频道仓（CatPaw 包，自己的订阅见 cctv/subscription.json）
+
+四、通用说明
+------------------------------------------------
+  - tvbox.json 与所有源文件必须在同一层目录，api 是相对路径，别单独挪文件。
+  - 文件名保持 ASCII，中文名在 json 的 name 里，避免 CDN 上空格/括号 404。
+  - 命令行自检：yingxia check https://atomhh86.github.io/yingxia-sources/misc/tvbox.json
+  - 自检受出口地区影响：这批源多是国内 CDN，境外出口会出现假失败。

@@ -1,6 +1,6 @@
 映匣 · 影视（movie）
 ================================================
-生成时间：2026-12-15 14:23
+生成时间：2026-12-15 14:28
 源数量：12
 
 一、订阅地址
@@ -10,15 +10,26 @@
 
 二、文件
 ------------------------------------------------
-  全站聚合（优化版+全季连播）             quanzhanhe.py      420.5 KB
-  全站聚合-全能版（壳子专属）             quanzhanqn.py      509.7 KB
-  茶杯狐                        chabeihu.py        23.7 KB
-  暴风资源18                     baofeng18.py       18.6 KB
-  蝴蝶影院18                     hudie18.py         32.9 KB
-  4K-AV                      4kav.py            23.1 KB
-  YouTube                    youtube.py         140.8 KB
-  稀饭动漫                       xifan.js           15.2 KB
-  樱花动漫                       sakura.js          14.1 KB
-  MX动漫                       mx.js              4.9 KB
-  MuteFun动漫                  mutefun.js         14.9 KB
-  哈密瓜动漫                      hamigua.py         35.6 KB
+  全站聚合（优化版+全季连播）quanzhanhe.py       420.5 KB  
+  全站聚合-全能版（壳子专属）quanzhanqn.py       509.7 KB  
+  茶杯狐                    chabeihu.py         23.7 KB   
+  暴风资源18                baofeng18.py        18.6 KB   
+  蝴蝶影院18                hudie18.py          32.9 KB   
+  4K-AV                     4kav.py             23.1 KB   
+  YouTube                   youtube.py          140.8 KB  
+  稀饭动漫                  xifan.js            15.2 KB   
+  樱花动漫                  sakura.js           14.1 KB   
+  MX动漫                    mx.js               4.9 KB    
+  MuteFun动漫               mutefun.js          14.9 KB   
+  哈密瓜动漫                hamigua.py          35.6 KB   
+
+三、注意
+------------------------------------------------
+  - YouTube：要先在源里的「登录账号」分类登录 YouTube，否则解析会要求验证
+
+四、通用说明
+------------------------------------------------
+  - tvbox.json 与所有源文件必须在同一层目录，api 是相对路径，别单独挪文件。
+  - 文件名保持 ASCII，中文名在 json 的 name 里，避免 CDN 上空格/括号 404。
+  - 命令行自检：yingxia check https://atomhh86.github.io/yingxia-sources/movie/tvbox.json
+  - 自检受出口地区影响：这批源多是国内 CDN，境外出口会出现假失败。

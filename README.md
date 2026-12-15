@@ -38,6 +38,13 @@ yingxia-sources/
 每个分类目录里：`tvbox.json`（订阅入口）+ ASCII 文件名的源文件 + `说明.txt`。
 文件名一律 ASCII，中文名放在 json 的 `name` 里，避免 CDN 上空格和括号被重写。
 
+## 已知限制
+
+- `.yxjs` / `.yxpy` 是加密脚本，只有映匣 App 能解密，命令行自检会直接报错，属正常。
+- `netdisk/wanou.js` 要夸克或 115 Cookie；`movie/youtube.py` 要先在源里登录 YouTube。
+- 命令行自检受出口地区影响：这批源多是国内 CDN，境外出口与机房 IP 都会被按地区拒绝或限速。
+- 藏了成人内容的源只在 `sup/`，其它分类不含。
+
 ## 维护
 
 源文件放本机 `tvbox/源/`，重新生成并推送：
