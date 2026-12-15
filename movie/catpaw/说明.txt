@@ -1,6 +1,0 @@
-猫源包 CatPawOpen（影视聚合，自己就是一条订阅）
-================================================
-它不是一个单站点，所以没有放进 movie/tvbox.json。
-订阅地址（单独加一条）：
-  https://atomhh86.github.io/yingxia-sources/movie/catpaw/index.js.md5
-载入后是一个包含几十个站点的合集。index.js 与 index.js.md5 必须成对更新。

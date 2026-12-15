@@ -30,16 +30,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
-    },
-    {
-      "key": "heitao",
-      "name": "黑桃短剧",
-      "type": 3,
-      "api": "./heitao.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
     }
   ],
   "lives": [],

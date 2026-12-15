@@ -1,0 +1,8 @@
+CatPaw 猫源包（影视聚合，本身是一条订阅）
+================================================
+它不是单个站点，所以 tvbox.json 里没有 sites；请直接订阅 md5 地址：
+
+  https://atomhh86.github.io/yingxia-sources/catpaw/index.js.md5
+
+映匣 › 设置 › 订阅 › 新增，粘贴上面这条。载入后是几十个站点的合集。
+index.js 与 index.js.md5 必须成对更新。

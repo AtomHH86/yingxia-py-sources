@@ -1,0 +1,10 @@
+字幕源（subtitle）
+================================================
+字幕脚本不是点播站点，不要把 tvbox.json 当影视订阅加。
+在 映匣 › 设置 › 字幕 › 字幕来源 里，逐个填下面的文件 URL：
+
+  SubHD 字幕（subhd.js，5.8 KB）
+  https://atomhh86.github.io/yingxia-sources/subtitle/subhd.js
+
+  迅雷字幕（thunder-sub.js，5.9 KB）
+  https://atomhh86.github.io/yingxia-sources/subtitle/thunder-sub.js
