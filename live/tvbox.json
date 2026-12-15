@@ -1,11 +1,36 @@
 {
   "name": "映匣 · 直播",
-  "sites": [],
+  "sites": [
+    {
+      "key": "cctv-cctv",
+      "name": "央视全频道",
+      "type": 3,
+      "api": "./cctv/cctv.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cctv-cctv4k",
+      "name": "央视4K",
+      "type": 3,
+      "api": "./cctv/cctv4k.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
   "lives": [
     {
-      "name": "直播电视",
+      "name": "直播电视（m3u 列表）",
       "url": "./live.m3u",
       "type": 0
+    },
+    {
+      "name": "央视仓直播（319 台）",
+      "url": "./cctv/lives.txt",
+      "ua": "Mozilla/5.0",
+      "header": {}
     }
   ],
   "parses": [],
