@@ -25,13 +25,14 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 | 分类 | 订阅地址 | 内容 |
 | --- | --- | --- |
 | Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧 |
-| 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、YouTube、动漫五站、如意资源 |
+| 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、如意资源 |
+| 动漫 | `https://atomhh86.github.io/yingxia-sources/anime/tvbox.json` | 稀饭、樱花、MX、MuteFun、哈密瓜动漫五站 |
 | 短剧 | `https://atomhh86.github.io/yingxia-sources/drama/tvbox.json` | 红果4K、红果弹幕版、短剧聚合八合一 |
 | 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify |
 | 网盘 | `https://atomhh86.github.io/yingxia-sources/netdisk/tvbox.json` | 玩偶（夸克 / 115） |
 | 小说 | `https://atomhh86.github.io/yingxia-sources/novel/tvbox.json` | 暂无，保留分类 |
 | 漫画 | `https://atomhh86.github.io/yingxia-sources/comic/tvbox.json` | 暂无，保留分类 |
-| 其他 | `https://atomhh86.github.io/yingxia-sources/misc/tvbox.json` | 暂无，保留分类 |
+| 其他 | `https://atomhh86.github.io/yingxia-sources/misc/tvbox.json` | YouTube |
 
 ### 1.2 直播订阅
 
@@ -70,10 +71,10 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 
 ```
 yingxia-sources/
-├── sup/  movie/  drama/  music/  netdisk/   # 点播分类
-├── novel/  comic/  misc/                    # 预留分类
+├── sup/  movie/  anime/  drama/  music/  netdisk/  # 点播分类
+├── novel/  comic/  misc/                    # 预留 / 其他
 ├── live/                                    # 直播（tvbox.json + live.m3u + cctv/）
-├── catpaw/  subtitle/  danmaku/             # 功能组件
+├── catpaw/  subtitle/  danmaku/             # 功能组件与弹幕占位
 ├── docs/                                    # 使用说明原文
 └── README.md
 ```

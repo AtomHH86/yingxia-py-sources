@@ -1,0 +1,60 @@
+{
+  "name": "映匣 · 动漫",
+  "sites": [
+    {
+      "key": "xifan",
+      "name": "稀饭动漫",
+      "type": 3,
+      "api": "./xifan.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "sakura",
+      "name": "樱花动漫",
+      "type": 3,
+      "api": "./sakura.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "mx",
+      "name": "MX动漫",
+      "type": 3,
+      "api": "./mx.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "mutefun",
+      "name": "MuteFun动漫",
+      "type": 3,
+      "api": "./mutefun.yxjs",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "hamigua",
+      "name": "哈密瓜动漫",
+      "type": 3,
+      "api": "./hamigua.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "ads": []
+}

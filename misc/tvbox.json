@@ -1,6 +1,17 @@
 {
   "name": "映匣 · 其他",
-  "sites": [],
+  "sites": [
+    {
+      "key": "youtube",
+      "name": "YouTube",
+      "type": 3,
+      "api": "./youtube.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ],
   "lives": [],
   "parses": [],
   "flags": [],
