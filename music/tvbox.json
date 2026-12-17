@@ -30,6 +30,26 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "netease",
+      "name": "网易云音乐",
+      "type": 3,
+      "api": "./netease.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "kugou",
+      "name": "酷狗音乐",
+      "type": 3,
+      "api": "./kugou.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],

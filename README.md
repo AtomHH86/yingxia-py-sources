@@ -24,13 +24,13 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 
 | 分类 | 订阅地址 | 内容 |
 | --- | --- | --- |
-| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧 |
+| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex，另含成人 IPTV 列表 |
 | 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、如意资源 |
 | 动漫 | `https://atomhh86.github.io/yingxia-sources/anime/tvbox.json` | 稀饭、樱花、MX、MuteFun、哈密瓜动漫五站 |
 | 短剧 | `https://atomhh86.github.io/yingxia-sources/drama/tvbox.json` | 红果4K、红果弹幕版、短剧聚合八合一 |
-| 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify |
+| 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify、网易云音乐、酷狗音乐 |
 | 网盘 | `https://atomhh86.github.io/yingxia-sources/netdisk/tvbox.json` | 玩偶（夸克 / 115） |
-| 小说 | `https://atomhh86.github.io/yingxia-sources/novel/tvbox.json` | 暂无，保留分类 |
+| 小说 | `https://atomhh86.github.io/yingxia-sources/novel/tvbox.json` | 275听书、易听书（有声书） |
 | 漫画 | `https://atomhh86.github.io/yingxia-sources/comic/tvbox.json` | 暂无，保留分类 |
 | 其他 | `https://atomhh86.github.io/yingxia-sources/misc/tvbox.json` | YouTube |
 
@@ -39,6 +39,8 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 | 分类 | 订阅地址 | 内容 |
 | --- | --- | --- |
 | 直播 | `https://atomhh86.github.io/yingxia-sources/live/tvbox.json` | 已合并：原 m3u 列表（约 92 台）+ 央视全频道 / 央视4K 站点 + 央视 lives 列表（319 台），只需订阅这一条 |
+
+> Sup 分类另含成人 IPTV m3u 直播表；按成人优先规则不并入通用直播订阅。
 
 > 备用地址（不走 Pages，直接取仓库原文）：
 > `https://raw.githubusercontent.com/AtomHH86/yingxia-sources/main/<分类>/tvbox.json`
@@ -64,8 +66,8 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 ## 三、分类规则
 
 - **成人优先**：只要源疑似成人 / 擦边内容，哪怕形态是短剧、动漫或聚合，也一律先归 `sup/`，不按内容形态分到其它目录。黑桃短剧因此在 `sup/`。
-- **形态分离**：直播、字幕、弹幕、CatPaw 等不是「点播站点合集」的内容，各自独立目录或并入直播订阅，不混进影视 json。
-- **直播合并**：所有直播列表和直播站点统一进 `live/tvbox.json`，央视包作为 `live/cctv/` 运行依赖存在，不再单独发订阅地址。
+- **形态分离**：字幕、弹幕、CatPaw 等不是「点播站点合集」的内容，各自独立目录；通用直播统一进 `live/tvbox.json`，不混进影视 json。
+- **直播合并与例外**：通用 m3u 和央视包合并为 `live/tvbox.json`，央视包作为 `live/cctv/` 运行依赖存在，不再单独发订阅地址；成人直播 / 成人 IPTV 按成人优先规则留在 `sup/`。
 
 ## 四、目录结构
 
@@ -86,12 +88,12 @@ yingxia-sources/
 
 - 点播目录发布的是 `.yxjs` / `.yxpy` 私有脚本，只有映匣 App 能解密运行；命令行不能执行加密产物，排障需修改本机 `源/` 明文后重新生成。
 - `live/cctv/` 直播蜘蛛和 `subtitle/` 字幕脚本保持原格式，未做点播私有转换。
-- `netdisk/wanou.yxjs` 需要夸克或 115 Cookie；`movie/youtube.yxpy` 需先在源内登录 YouTube。
+- `netdisk/wanou.yxjs` 需要夸克或 115 Cookie；`misc/youtube.yxpy` 需先在源内登录 YouTube。
 - 命令行自检受出口地区影响：国内 CDN 可能对境外出口和机房 IP 返回 403 / 限速，不代表 iPhone 真机不可用。
 
 ## 六、维护更新
 
-新源放进本机 `tvbox/源/`（新 Python 源丢 `源/py/`），然后执行：
+新源放进本机 `tvbox/源/` 根目录或 `源/py/`，然后执行：
 
 ```sh
 tvbox/tools/sync-sources.sh

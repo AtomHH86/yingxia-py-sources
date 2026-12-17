@@ -60,9 +60,35 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "bantang18",
+      "name": "半糖直播18",
+      "type": 3,
+      "api": "./bantang18.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "9sex",
+      "name": "9Sex",
+      "type": 3,
+      "api": "./9sex.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
-  "lives": [],
+  "lives": [
+    {
+      "name": "成人 IPTV 合并列表",
+      "url": "./adult-iptv.m3u",
+      "type": 0
+    }
+  ],
   "parses": [],
   "flags": [],
   "ijk": [],
