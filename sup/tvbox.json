@@ -80,6 +80,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "aman",
+      "name": "aman漫画",
+      "type": 3,
+      "api": "./aman.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [

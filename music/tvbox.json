@@ -50,6 +50,36 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "kuwo",
+      "name": "酷我音乐",
+      "type": 3,
+      "api": "./kuwo.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "migu",
+      "name": "咪咕音乐",
+      "type": 3,
+      "api": "./migu.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "juhe-music",
+      "name": "聚合音乐",
+      "type": 3,
+      "api": "./juhe-music.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],

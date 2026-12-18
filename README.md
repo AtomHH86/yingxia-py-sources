@@ -24,11 +24,11 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 
 | 分类 | 订阅地址 | 内容 |
 | --- | --- | --- |
-| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex，另含成人 IPTV 列表 |
+| Sup | `https://atomhh86.github.io/yingxia-sources/sup/tvbox.json` | SupJAV、MissAV、MissAV18、AVJB18、InsAV、黑桃短剧、半糖直播18、9Sex、aman漫画，另含成人 IPTV 列表 |
 | 影视 | `https://atomhh86.github.io/yingxia-sources/movie/tvbox.json` | 全站聚合 ×2、茶杯狐、暴风、蝴蝶影院、4K-AV、如意资源 |
-| 动漫 | `https://atomhh86.github.io/yingxia-sources/anime/tvbox.json` | 稀饭、樱花、MX、MuteFun、哈密瓜动漫五站 |
+| 动漫 | `https://atomhh86.github.io/yingxia-sources/anime/tvbox.json` | 稀饭、樱花、MX、MuteFun、哈密瓜、爱站动漫 |
 | 短剧 | `https://atomhh86.github.io/yingxia-sources/drama/tvbox.json` | 红果4K、红果弹幕版、短剧聚合八合一 |
-| 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify、网易云音乐、酷狗音乐 |
+| 音乐 | `https://atomhh86.github.io/yingxia-sources/music/tvbox.json` | 全网音乐、明明音乐、Spotify、网易云、酷狗、酷我、咪咕、聚合音乐 |
 | 网盘 | `https://atomhh86.github.io/yingxia-sources/netdisk/tvbox.json` | 玩偶（夸克 / 115） |
 | 小说 | `https://atomhh86.github.io/yingxia-sources/novel/tvbox.json` | 275听书、易听书（有声书） |
 | 漫画 | `https://atomhh86.github.io/yingxia-sources/comic/tvbox.json` | 暂无，保留分类 |

@@ -50,6 +50,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {}
+    },
+    {
+      "key": "aizhan",
+      "name": "爱站动漫",
+      "type": 3,
+      "api": "./aizhan.yxpy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
     }
   ],
   "lives": [],
