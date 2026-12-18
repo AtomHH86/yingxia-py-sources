@@ -12,16 +12,6 @@
       "ext": {}
     },
     {
-      "key": "sakura",
-      "name": "樱花动漫",
-      "type": 3,
-      "api": "./sakura.yxjs",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "mx",
       "name": "MX动漫",
       "type": 3,

@@ -2,30 +2,10 @@
   "name": "映匣 · Sup",
   "sites": [
     {
-      "key": "supjav",
-      "name": "SupJAV",
-      "type": 3,
-      "api": "./supjav.yxjs",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
       "key": "missav",
       "name": "MissAV",
       "type": 3,
       "api": "./missav.yxjs",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
-      "key": "missav18",
-      "name": "MissAV18",
-      "type": 3,
-      "api": "./missav18.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -66,26 +46,6 @@
       "name": "半糖直播18",
       "type": 3,
       "api": "./bantang18.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
-      "key": "9sex",
-      "name": "9Sex",
-      "type": 3,
-      "api": "./9sex.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
-      "key": "aman",
-      "name": "aman漫画",
-      "type": 3,
-      "api": "./aman.yxpy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

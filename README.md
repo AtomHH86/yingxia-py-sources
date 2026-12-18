@@ -12,7 +12,8 @@ GitHub Pages 托管的分类源，不需要 Cloudflare。每个分类目录一�
 3. [分类规则](#三分类规则)
 4. [目录结构](#四目录结构)
 5. [已知限制](#五已知限制)
-6. [维护更新](#六维护更新)
+6. [自动检测与隐藏](#六自动检测与隐藏)
+7. [维护更新](#七维护更新)
 
 ---
 
@@ -91,7 +92,30 @@ yingxia-sources/
 - `netdisk/wanou.yxjs` 需要夸克或 115 Cookie；`misc/youtube.yxpy` 需先在源内登录 YouTube。
 - 命令行自检受出口地区影响：国内 CDN 可能对境外出口和机房 IP 返回 403 / 限速，不代表 iPhone 真机不可用。
 
-## 六、维护更新
+## 六、自动检测与隐藏
+
+每次更新先用 `yingxia check` 检测明文点播源：失败的源不写进对应 `tvbox.json`（文件仍保留在目录里），
+下次更新检测通过会自动恢复显示。
+- 私有脚本（`.yxjs` / `.yxpy`）命令行不能执行，不参与检测，始终显示。
+- 需要 Cookie / 登录的源（如玩偶）命令行无法代测，始终显示。
+- 检测走本机网络出口，可能受地区限制出现假失败；被隐藏的源可以在下次更新自动恢复，或临时用 `--skip-health` 沿用上次状态。
+
+本次检测隐藏（10 个）：
+
+| 分类 | 名称 | 失败阶段 | 原因 |
+| --- | --- | --- | --- |
+| Sup | SupJAV | media | media URL failed: avdb.stream27.com: ECONNRESET |
+| Sup | MissAV18 | all-empty | home/category empty and search found nothing (searchable=1) |
+| Sup | 9Sex | all-empty | home/category empty and search found nothing (searchable=1) |
+| Sup | aman漫画 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED aman3.org HTTPSConnectionPool(host='aman3.org', por |
+| 影视 | 茶杯狐 | media | all 3 lines failed: 蝴蝶专线: media URL returned HTTP 404; 线路2: media URL returned HTTP 403; 相关推荐: media URL returned HTTP 4 |
+| 影视 | 暴风资源18 | media | media URL returned HTTP 404 |
+| 影视 | 4K-AV | home | home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', por |
+| 动漫 | 樱花动漫 | media | media URL returned HTTP 404 |
+| 小说 | 275听书 | media | media URL failed: audio.xmcdn.com: UND_ERR_SOCKET |
+| 小说 | 易听书 | home | home/category empty; upstream network request failed: PY_HTTP_FAILED www.yitingshu.com HTTPSConnectionPool(host='www.yit |
+
+## 七、维护更新
 
 新源放进本机 `tvbox/源/` 根目录或 `源/py/`，然后执行：
 

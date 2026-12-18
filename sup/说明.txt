@@ -1,7 +1,7 @@
 映匣 · Sup（sup）
 ================================================
-生成时间：2026-12-18 09:16
-点播源数量：9　直播列表：1
+生成时间：2026-12-18 09:31
+点播源数量：5　直播列表：1　已隐藏：4
 
 一、订阅地址
 ------------------------------------------------
@@ -10,32 +10,34 @@
 
 二、文件
 ------------------------------------------------
-  SupJAV                    supjav.yxjs         14.7 KB   
   MissAV                    missav.yxjs         12.6 KB   
-  MissAV18                  missav18.yxpy       15.4 KB   
   AVJB18                    avjb18.yxpy         13.8 KB   
   InsAV                     insav.yxjs          9.9 KB    ← 加密脚本 .yxjs，仅映匣可解
   黑桃短剧                  heitao.yxjs         11.6 KB   
   半糖直播18                bantang18.yxpy      33.4 KB   ← 成人直播形态，按成人优先归 Sup
-  9Sex                      9sex.yxpy           15.8 KB   ← 成人内容，按成人优先归 Sup
-  aman漫画                  aman.yxpy           5.4 KB    ← H 漫站（aman3.org），按成人优先归 Sup
   成人 IPTV 合并列表        adult-iptv.m3u      24.4 KB   ← m3u 直播列表；成人优先归 Sup
 
 注意
 ------------------------------------------------
-  - SupJAV：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - MissAV：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - MissAV18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - AVJB18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - InsAV：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 黑桃短剧：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 半糖直播18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - 9Sex：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - aman漫画：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 本分类的 js/py 已在发布仓库加密为 yxjs/yxpy；明文原件只保留在本机 源/ 收件夹，要修改请改原件后重新运行 sync-sources.sh。
+
+已隐藏（自动检测失败，下次检测通过自动恢复显示）
+------------------------------------------------
+  - SupJAV（supjav.yxjs）：media media URL failed: avdb.stream27.com: ECONNRESET
+  - MissAV18（missav18.yxpy）：all-empty home/category empty and search found nothing (searchable=1)
+  - 9Sex（9sex.yxpy）：all-empty home/category empty and search found nothing (searchable=1)
+  - aman漫画（aman.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED aman3.org HTTPSConnectionPool(host='aman3.org', port=443): Max retries exceeded with url: /
 
 通用说明
 ------------------------------------------------
+  - 每次更新会先跑 yingxia check 检测明文点播源，失败的源不列进 tvbox.json
+    （文件仍保留）；下次检测通过会自动恢复显示。
+  - 私有脚本（.yxjs/.yxpy）和需要 Cookie/登录的源命令行测不了，始终显示。
   - tvbox.json 与所有源文件必须在同一层目录，api 是相对路径，别单独挪文件。
   - 文件名保持 ASCII，中文名在 json 的 name 里，避免 CDN 上空格/括号 404。
   - 命令行自检：yingxia check https://atomhh86.github.io/yingxia-sources/sup/tvbox.json

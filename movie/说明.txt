@@ -1,7 +1,7 @@
 映匣 · 影视（movie）
 ================================================
-生成时间：2026-12-18 09:16
-点播源数量：7　直播列表：0
+生成时间：2026-12-18 09:31
+点播源数量：4　直播列表：0　已隐藏：3
 
 一、订阅地址
 ------------------------------------------------
@@ -12,25 +12,28 @@
 ------------------------------------------------
   全站聚合（优化版+全季连播）quanzhanhe.yxpy     334.5 KB  
   全站聚合-全能版（壳子专属）quanzhanqn.yxpy     384.9 KB  
-  茶杯狐                    chabeihu.yxpy       7.9 KB    
-  暴风资源18                baofeng18.yxpy      6.9 KB    
   蝴蝶影院18                hudie18.yxpy        9.7 KB    
-  4K-AV                     4kav.yxpy           8.1 KB    
   如意资源                  ruyi.yxjs           3.0 KB    ← 自写苹果 CMS 源，只保留可直链播放的 m3u8 线路
 
 注意
 ------------------------------------------------
   - 全站聚合（优化版+全季连播）：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 全站聚合-全能版（壳子专属）：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - 茶杯狐：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - 暴风资源18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 蝴蝶影院18：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
-  - 4K-AV：映匣私有脚本（.yxpy），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 如意资源：映匣私有脚本（.yxjs），只有映匣 App 能打开，命令行不能执行加密产物，属正常。
   - 本分类的 js/py 已在发布仓库加密为 yxjs/yxpy；明文原件只保留在本机 源/ 收件夹，要修改请改原件后重新运行 sync-sources.sh。
 
+已隐藏（自动检测失败，下次检测通过自动恢复显示）
+------------------------------------------------
+  - 茶杯狐（chabeihu.yxpy）：media all 3 lines failed: 蝴蝶专线: media URL returned HTTP 404; 线路2: media URL returned HTTP 403; 相关推荐: media URL returned HTTP 403
+  - 暴风资源18（baofeng18.yxpy）：media media URL returned HTTP 404
+  - 4K-AV（4kav.yxpy）：home home/category empty; upstream network request failed: PY_HTTP_FAILED 4k-av.com HTTPSConnectionPool(host='4k-av.com', port=443): Max retries exceeded with url: /
+
 通用说明
 ------------------------------------------------
+  - 每次更新会先跑 yingxia check 检测明文点播源，失败的源不列进 tvbox.json
+    （文件仍保留）；下次检测通过会自动恢复显示。
+  - 私有脚本（.yxjs/.yxpy）和需要 Cookie/登录的源命令行测不了，始终显示。
   - tvbox.json 与所有源文件必须在同一层目录，api 是相对路径，别单独挪文件。
   - 文件名保持 ASCII，中文名在 json 的 name 里，避免 CDN 上空格/括号 404。
   - 命令行自检：yingxia check https://atomhh86.github.io/yingxia-sources/movie/tvbox.json

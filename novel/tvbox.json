@@ -1,27 +1,6 @@
 {
   "name": "映匣 · 小说",
-  "sites": [
-    {
-      "key": "275tingshu",
-      "name": "275听书",
-      "type": 3,
-      "api": "./275tingshu.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    },
-    {
-      "key": "yitingshu",
-      "name": "易听书",
-      "type": 3,
-      "api": "./yitingshu.yxpy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {}
-    }
-  ],
+  "sites": [],
   "lives": [],
   "parses": [],
   "flags": [],
